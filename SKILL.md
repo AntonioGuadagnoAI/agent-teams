@@ -98,7 +98,7 @@ Non fare "fire and forget". Un team lasciato incustodito rischia di sprecare lav
 
 ## Step 6: Spegni
 
-Per terminare un teammate in modo pulito, chiediglielo per nome (es. "Chiedi al teammate researcher di spegnersi"). Il teammate puo approvare e uscire, o rifiutare con una motivazione. Lo spegnimento puo essere lento perche il teammate prima finisce la richiesta o la tool call in corso. Le directory del team vengono ripulite automaticamente alla fine della sessione; non c'e uno step di cleanup manuale.
+Per terminare un teammate in modo pulito, chiediglielo per nome (es. "Chiedi al teammate researcher di spegnersi"). Il teammate puo approvare e uscire, o rifiutare con una motivazione. Lo spegnimento puo essere lento perche il teammate prima finisce la richiesta o la tool call in corso. Alla fine della sessione la config del team viene rimossa automaticamente, mentre la task list persiste localmente (retention `cleanupPeriodDays`); non c'e uno step di cleanup manuale. Dettagli in `references/mechanics.md`.
 
 ## Checklist best practice
 
